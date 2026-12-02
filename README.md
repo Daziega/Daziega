@@ -1,45 +1,24 @@
-# Hi, I’m Desmond 👋
+# Desmond Aziega
 
-I’m a **Data Science student** and **beginner in Data & AI**, currently learning the fundamentals and building a strong foundation in data analysis and artificial intelligence.
+**Financial Analyst | FP&A | Variance Analysis**
+Based in Spain · Open to Financial Analyst roles in Spain and the EU
 
-My long-term goal is to build **AI and data-driven solutions** that help **SMEs optimize processes and improve decision-making**.
+I turn accounting and operational data into budgets, forecasts and reports that managers can act on. My background is hands-on finance: payroll, tax, reconciliations and period-end close, now combined with Excel modelling, SQL and Power BI.
 
----
+## Experience highlights
+- Ran payroll for 110 to 150 staff and handled monthly, quarterly and annual tax filings (MES Contracting)
+- Managed AP/AR, reconciliations and period-end close across projects from USD 100,000 to over USD 10 million
+- Led budgeting, forecasting and variance analysis, and reported to management and US donor partners (Meaningful Life International)
 
-## Currently Learning
+## Projects
+| Project | What it shows | Tools |
+|---|---|---|
+| [StellarMart Excel Analytics](https://github.com/Daziega/StellarMart-Excel-Analytics) | Retail performance analysis of 5,000 transactions and $13.3M revenue, with three interactive dashboards | Excel, Pivot Tables, Slicers |
+| [Retail Demand Forecasting](https://github.com/Daziega/retail-demand-forecasting) | [One line: what you forecast and the result] | Python, Pandas, Jupyter |
+| SaaS FP&A KPI Model *(in progress)* | MRR bridge, NRR, CAC and refund analysis with a SQL KPI layer | SQL, DuckDB, Power BI |
 
-- Python for data analysis  
-- SQL for working with data  
-- Data science fundamentals  
-- Introductory machine learning concepts  
-- Git & GitHub
+## Tools
+Excel (Power Query, modelling) · SQL · Power BI · Python (Pandas, NumPy, Matplotlib) · Git
 
----
-
-## Tools (Beginner Level)
-
-- Python  
-- SQL  
-- Pandas, NumPy  
-- Matplotlib, Seaborn  
-- Jupyter Notebook  
-- Git & GitHub  
-
----
-
-## About This GitHub
-
-This GitHub documents my **learning journey**.  
-You’ll find practice work, notes, and small experiments as I learn new tools and concepts.
-
----
-
-## Focus
-
-- Learning by doing  
-- Building strong fundamentals  
-- Progressing step by step into Data & AI  
-
----
-
-*This profile will evolve as my skills grow.*
+## Contact
+daziega@gmail.com · [LinkedIn](https://www.linkedin.com/in/desmond-aziega/)
